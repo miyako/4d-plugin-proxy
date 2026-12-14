@@ -2,7 +2,7 @@ name: Ownership
 
 on:
   push:
-    branches: [master, miyako-proxy-ownership-audit]
+    branches: [main, miyako-proxy-ownership-audit]
     paths:
       - '4D Plugin API/**'
       - '4DPlugin.cpp'
@@ -12,7 +12,7 @@ on:
       - '.github/tests/test_ownership.py'
       - '.github/workflows/ownership.yml'
   pull_request:
-    branches: [master]
+    branches: [main]
     paths:
       - '4D Plugin API/**'
       - '4DPlugin.cpp'
